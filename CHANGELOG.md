@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/gravitee-io/gravitee-policy-mock/compare/2.0.0...2.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* refine xml content type detection ([684d243](https://github.com/gravitee-io/gravitee-policy-mock/commit/684d24345e99f569ef4db821aa124d5652b35be9))
+
 # [2.0.0](https://github.com/gravitee-io/gravitee-policy-mock/compare/1.15.0...2.0.0) (2026-02-13)
 
 
